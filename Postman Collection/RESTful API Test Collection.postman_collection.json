@@ -1,0 +1,233 @@
+{
+	"info": {
+		"_postman_id": "2e9565e6-dc8c-43a0-895a-1a449b128ac1",
+		"name": "RESTful API Test Collection",
+		"description": "Collection with positive and negative test cases for RESTful API endpoints",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "14412593"
+	},
+	"item": [
+		{
+			"name": "GET Requests",
+			"item": [
+				{
+					"name": "Get Object by ID (Valid ID)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/5",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"5"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Object by ID (Invalid ID)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/0001",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"0001"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "POST Requests",
+			"item": [
+				{
+					"name": "Create Object (Valid Data)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Laptop\",\n    \"data\": {\n        \"year\": 2024,\n        \"price\": 1200,\n        \"CPU model\": \"Intel i7\",\n        \"Hard disk size\": \"1 TB\"\n    }\n}"
+						},
+						"url": {
+							"raw": "https://api.restful-api.dev/objects",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Object (Invalid Data)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"invalid_field\": \"test\"\n}"
+						},
+						"url": {
+							"raw": "https://api.restful-api.dev/objects",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "PUT Requests",
+			"item": [
+				{
+					"name": "Update Object (Valid ID & Data)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Laptop Pro\",\n    \"data\": {\n        \"year\": 2025,\n        \"price\": 1500,\n        \"CPU model\": \"Intel i9\",\n        \"Hard disk size\": \"2 TB\"\n    }\n}"
+						},
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/ff8081819782e69e0198ebb9f4c64992",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"ff8081819782e69e0198ebb9f4c64992"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Object (Invalid ID)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Invalid Update\"\n}"
+						},
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/0001",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"0001"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "DELETE Requests",
+			"item": [
+				{
+					"name": "Delete Object (Valid ID)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/ff8081819782e69e0198ebb9f4c64992",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"ff8081819782e69e0198ebb9f4c64992"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Object (Invalid ID)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://api.restful-api.dev/objects/0001",
+							"protocol": "https",
+							"host": [
+								"api",
+								"restful-api",
+								"dev"
+							],
+							"path": [
+								"objects",
+								"0001"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

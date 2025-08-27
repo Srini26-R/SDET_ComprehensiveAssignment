@@ -1,0 +1,7 @@
+<suite name="Make My Trip_Test Suite">
+	<test name="Make My Trip Test">
+		<classes>
+			<class name="testngPackage.MakeMyTripClass" />
+		</classes>
+	</test>
+</suite>

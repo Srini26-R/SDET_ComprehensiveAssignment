@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-27T18:35:46 IST" name="Make My Trip_Test Suite" finished-at="2025-08-27T18:36:04 IST" duration-ms="18188">
+    <groups>
+    </groups>
+    <test started-at="2025-08-27T18:35:46 IST" name="Make My Trip Test" finished-at="2025-08-27T18:36:04 IST" duration-ms="18188">
+      <class name="testngPackage.MakeMyTripClass">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:35:46 IST" name="launchBrowser" finished-at="2025-08-27T18:35:50 IST" duration-ms="4623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="logoCheck()[pri:1, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:35:50 IST" name="logoCheck" finished-at="2025-08-27T18:35:50 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoCheck -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:35:50 IST" name="closeBrowser" finished-at="2025-08-27T18:35:51 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:35:51 IST" name="launchBrowser" finished-at="2025-08-27T18:35:53 IST" duration-ms="2685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="flightSearch()[pri:2, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:35:53 IST" name="flightSearch" finished-at="2025-08-27T18:36:03 IST" duration-ms="10055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flightSearch -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testngPackage.MakeMyTripClass@1a84f40f]" started-at="2025-08-27T18:36:03 IST" name="closeBrowser" finished-at="2025-08-27T18:36:04 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testngPackage.MakeMyTripClass -->
+    </test> <!-- Make My Trip Test -->
+  </suite> <!-- Make My Trip_Test Suite -->
+</testng-results>
